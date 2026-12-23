@@ -79,6 +79,3 @@ runtime requirements.
   synthetic-input support.
 - [agent-substrate / substrate](https://github.com/agent-substrate/substrate) —
   release-transition safety and agent lifecycle co-design.
-
-Toronto, Canada · [tryambakkaushik.com](https://www.tryambakkaushik.com/) ·
-[LinkedIn](https://www.linkedin.com/in/tryambakkaushik/)
