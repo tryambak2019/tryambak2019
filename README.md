@@ -64,18 +64,3 @@ runtime requirements.
 
 `distributed inference` · `agent lifecycle` · `failure recovery` ·
 `multimodal serving` · `hardware-aware placement` · `Kubernetes`
-
-## Selected projects
-
-- [llm-d / llm-d-async](https://github.com/llm-d/llm-d-async) — multi-replica
-  lifecycle and recovery validation.
-- [sgl-project / sglang](https://github.com/sgl-project/sglang) — elastic
-  fixed-slot GPU-rank recovery lifecycle.
-- [vllm-project / vllm](https://github.com/vllm-project/vllm) — multimodal
-  preprocessing for OpenVLA and Cohere2 Vision.
-- [vllm-project / semantic-router](https://github.com/vllm-project/semantic-router)
-  — agentic streaming and execution-path consistency.
-- [NVIDIA / flashdreams](https://github.com/NVIDIA/flashdreams) — composite
-  synthetic-input support.
-- [agent-substrate / substrate](https://github.com/agent-substrate/substrate) —
-  release-transition safety and agent lifecycle co-design.
