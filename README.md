@@ -1,11 +1,10 @@
 # Tryambak Kaushik
 
-- Production AI infrastructure across distributed inference, recovery, and
-  Kubernetes control planes.
-- Upstream contributions across the llm-d ecosystem, vLLM, SGLang, NVIDIA
-  FlashDreams, Dynamo, Agent Substrate, and Semantic Router.
-- Current work on agent lifecycle signals and hardware-aware inference
-  configuration selection.
+Production AI infrastructure across distributed inference, recovery, and
+Kubernetes control planes.
+
+`distributed inference` · `agent lifecycle` · `failure recovery` ·
+`multimodal serving` · `hardware-aware placement` · `Kubernetes`
 
 ## Selected upstream engineering
 
@@ -59,8 +58,3 @@ Substrate.
 Participating in KServe design discussions around eligibility, deterministic
 ranking, explainable status, and conformance scenarios for hardware-specific
 runtime requirements.
-
-## Areas of focus
-
-`distributed inference` · `agent lifecycle` · `failure recovery` ·
-`multimodal serving` · `hardware-aware placement` · `Kubernetes`
