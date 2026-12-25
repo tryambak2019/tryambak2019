@@ -35,7 +35,7 @@ Building and testing model-serving systems for scale and failure recovery.
 </tr>
 <tr>
 <td><strong>Distributed inference reliability</strong></td>
-<td>Eliminated a <strong>3×</strong> broker backlog overcount, making llm-d’s queue-depth reporting accurate across replicas. Tested scaling and recovery across Redis and Valkey replicas and covered PostgreSQL handoff and crash recovery.<br>
+<td>Eliminated a <strong>3×</strong> broker backlog overcount, making llm-d’s queue-depth reporting accurate across replicas.<br>
 <strong>Merged</strong> · <a href="https://github.com/llm-d/llm-d-async/pull/606">Backlog aggregation</a> · <a href="https://github.com/llm-d/llm-d-async/pull/574">Multi-replica testing</a> · <a href="https://github.com/llm-d/llm-d-async/pull/593">Lifecycle disruptions</a> · <a href="https://github.com/llm-d/llm-d-async/pull/609">SQL lifecycle</a> · <a href="https://github.com/llm-d/llm-d/pull/3300">llm-d dashboard aggregation</a><br>
 <strong>Open PRs</strong> · <a href="https://github.com/llm-d/llm-d/pull/3324">GCP monitoring alignment</a> · <a href="https://github.com/llm-d/llm-d/pull/3325">Dashboard release scoping</a></td>
 </tr>
