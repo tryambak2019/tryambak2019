@@ -31,7 +31,7 @@ llm-d · Agent Substrate</td>
 </tr>
 <tr>
 <td><strong>Multimodal serving</strong></td>
-<td>Cut OpenVLA’s host-to-GPU image payload by <strong>87.5%</strong> with identical perplexity across 10,439 scored tokens on NVIDIA H200. Added replayable synthetic inputs across FlashDreams modes.<br>
+<td>Cut OpenVLA’s host-to-GPU image payload by <strong>87.5%</strong> (24 → 3 bytes per pixel), with identical perplexity on NVIDIA H200. Added replayable synthetic inputs across FlashDreams modes.<br>
 <strong>Merged</strong> · <a href="https://github.com/vllm-project/vllm/pull/75899">OpenVLA GPU normalization</a> · <a href="https://github.com/NVIDIA/flashdreams/pull/684">FlashDreams input replay</a></td>
 </tr>
 <tr>
