@@ -36,8 +36,10 @@ llm-d · Agent Substrate</td>
 </tr>
 <tr>
 <td><strong>In review</strong></td>
-<td><a href="https://github.com/sgl-project/sglang/pull/42780">SGLang GPU-rank recovery</a><br>
-<a href="https://github.com/vllm-project/vllm/pull/76606">Cohere2 Vision processing</a><br>
-<a href="https://github.com/vllm-project/semantic-router/pull/9756">Semantic Router response consistency</a></td>
+<td>
+<a href="https://github.com/sgl-project/sglang/pull/42780">SGLang GPU-rank recovery</a> ·
+<a href="https://github.com/vllm-project/vllm/pull/76606">Cohere2 Vision processing</a> ·
+<a href="https://github.com/vllm-project/semantic-router/pull/9756">Semantic Router response consistency</a>
+</td>
 </tr>
 </table>
