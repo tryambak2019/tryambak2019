@@ -15,8 +15,7 @@ Building and testing model-serving systems for scale and failure recovery.
 <table>
 <tr>
 <td><strong><a href="https://github.com/llm-d/llm-d/issues/3308">KV-aware agent lifecycle</a></strong></td>
-<td>Exploring how paused agents can free inference capacity and reclaim it on resume.<br>
-llm-d · Agent Substrate</td>
+<td>Exploring how paused agents can free inference capacity and reclaim it on resume.</td>
 </tr>
 <tr>
 <td><strong><a href="https://github.com/kserve/kserve/issues/6277">Hardware-aware inference configuration</a></strong></td>
