@@ -7,29 +7,21 @@ Building and testing model-serving systems for scale and failure recovery.
 [Dynamo](https://github.com/ai-dynamo/snapshot/pull/518) ·
 [llm-d](https://github.com/llm-d/llm-d/pull/3300) ·
 [Semantic Router](https://github.com/vllm-project/semantic-router/pull/8943) ·
-[SGLang (open PR)](https://github.com/sgl-project/sglang/pull/42780) ·
+[SGLang (in review)](https://github.com/sgl-project/sglang/pull/42780) ·
 [vLLM](https://github.com/vllm-project/vllm/pull/75899)
 
 ## Ongoing work
 
-### Active design discussions
-
 <table>
 <tr>
 <td><strong><a href="https://github.com/llm-d/llm-d/issues/3308">KV-aware agent lifecycle</a></strong></td>
-<td>Exploring how paused agents can free inference capacity and reclaim it on resume. <a href="https://github.com/llm-d/llm-d/issues/3308#issuecomment-7819728568">Shared proof-of-concept results</a>.</td>
+<td>Exploring how paused agents can free inference capacity and reclaim it on resume.</td>
 </tr>
 <tr>
 <td><strong><a href="https://github.com/kserve/kserve/issues/6277">Hardware-aware inference configuration</a></strong></td>
-<td>Designing eligibility rules and deterministic ranking for hardware-aware inference in KServe. <a href="https://github.com/kserve/kserve/issues/6277#issuecomment-5881894485">Proposed prototype scope</a>.</td>
+<td>Designing eligibility rules and deterministic ranking for hardware-aware inference in KServe.</td>
 </tr>
 </table>
-
-### Open pull requests
-
-[SGLang GPU-rank recovery](https://github.com/sgl-project/sglang/pull/42780) ·
-[Cohere2 Vision processing](https://github.com/vllm-project/vllm/pull/76606) ·
-[Semantic Router response consistency](https://github.com/vllm-project/semantic-router/pull/9756)
 
 ## Selected upstream engineering
 
@@ -53,5 +45,13 @@ Building and testing model-serving systems for scale and failure recovery.
 <td><strong>Agentic serving</strong></td>
 <td>Enabled ReMoM to stream its final response directly to clients while preserving its multi-round reasoning workflow.<br>
 <strong>Merged</strong> · <a href="https://github.com/vllm-project/semantic-router/pull/8943">ReMoM native streaming</a></td>
+</tr>
+<tr>
+<td><strong>In review</strong></td>
+<td>
+<a href="https://github.com/sgl-project/sglang/pull/42780">SGLang GPU-rank recovery</a> ·
+<a href="https://github.com/vllm-project/vllm/pull/76606">Cohere2 Vision processing</a> ·
+<a href="https://github.com/vllm-project/semantic-router/pull/9756">Semantic Router response consistency</a>
+</td>
 </tr>
 </table>
