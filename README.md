@@ -30,9 +30,14 @@ llm-d · Agent Substrate</td>
 <strong>Merged</strong> · <a href="https://github.com/llm-d/llm-d-batch-gateway/pull/685">Batch takeover</a> · <a href="https://github.com/ai-dynamo/snapshot/pull/518">Dynamo Snapshot recovery</a> · <a href="https://github.com/agent-substrate/substrate/pull/3493">Release transitions</a></td>
 </tr>
 <tr>
-<td><strong>Multimodal and agentic serving</strong></td>
-<td>Moved OpenVLA image normalization to the GPU, enabled native streaming for ReMoM’s final response, and added synthetic-input replay in FlashDreams.<br>
-<strong>Merged</strong> · <a href="https://github.com/vllm-project/vllm/pull/75899">OpenVLA normalization</a> · <a href="https://github.com/vllm-project/semantic-router/pull/8943">ReMoM streaming</a> · <a href="https://github.com/NVIDIA/flashdreams/pull/684">FlashDreams synthetic inputs</a></td>
+<td><strong>Multimodal serving</strong></td>
+<td>Cut OpenVLA’s host-to-GPU image payload by <strong>87.5%</strong> with identical perplexity across 10,439 scored tokens on NVIDIA H200. Added replayable synthetic inputs across FlashDreams modes.<br>
+<strong>Merged</strong> · <a href="https://github.com/vllm-project/vllm/pull/75899">OpenVLA GPU normalization</a> · <a href="https://github.com/NVIDIA/flashdreams/pull/684">FlashDreams input replay</a></td>
+</tr>
+<tr>
+<td><strong>Agentic serving</strong></td>
+<td>Enabled ReMoM to stream its final response directly to clients while preserving its multi-round reasoning workflow.<br>
+<strong>Merged</strong> · <a href="https://github.com/vllm-project/semantic-router/pull/8943">ReMoM native streaming</a></td>
 </tr>
 <tr>
 <td><strong>In review</strong></td>
