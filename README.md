@@ -41,7 +41,9 @@ Building and testing model-serving systems for scale and failure recovery.
 </tr>
 <tr>
 <td><strong>Runtime resilience</strong></td>
-<td>Added epoch-based guards for batch takeover, tested Dynamo SnapshotJob recovery across restarts, and added upgrade and rollback checks.<br>
+<td><strong>Dynamo Snapshot</strong> — Added five required CI checks for failure handling and restart recovery.<br>
+<strong>llm-d Batch Gateway</strong> — Added epoch-based guards to protect batch jobs during worker takeover.<br>
+<strong>Agent Substrate</strong> — Added policy checks to reject unsupported upgrades and rollbacks.<br>
 <strong>Merged</strong> · <a href="https://github.com/llm-d/llm-d-batch-gateway/pull/685">Batch takeover</a> · <a href="https://github.com/ai-dynamo/snapshot/pull/518">Dynamo Snapshot recovery</a> · <a href="https://github.com/agent-substrate/substrate/pull/3493">Release transitions</a><br>
 <strong>Open PR</strong> · <a href="https://github.com/sgl-project/sglang/pull/42780">SGLang GPU-rank recovery</a></td>
 </tr>
