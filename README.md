@@ -23,7 +23,7 @@ Building and testing model-serving systems for scale and failure recovery.
 </tr>
 </table>
 
-## Selected upstream engineering
+## Selected work
 
 <table>
 <tr>
