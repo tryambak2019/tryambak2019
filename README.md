@@ -35,7 +35,8 @@ Building and testing model-serving systems for scale and failure recovery.
 <tr>
 <td><strong><a href="https://github.com/llm-d/llm-d-async/issues/564">Distributed inference reliability</a></strong></td>
 <td>Tested scaling and recovery across Redis and Valkey replicas, covered PostgreSQL handoff and crash recovery, and fixed dashboard double-counting.<br>
-<strong>Merged</strong> · <a href="https://github.com/llm-d/llm-d-async/pull/574">Multi-replica testing</a> · <a href="https://github.com/llm-d/llm-d-async/pull/593">Lifecycle disruptions</a> · <a href="https://github.com/llm-d/llm-d-async/pull/609">SQL lifecycle</a> · <a href="https://github.com/llm-d/llm-d/pull/3300">llm-d dashboard aggregation</a></td>
+<strong>Merged</strong> · <a href="https://github.com/llm-d/llm-d-async/pull/574">Multi-replica testing</a> · <a href="https://github.com/llm-d/llm-d-async/pull/593">Lifecycle disruptions</a> · <a href="https://github.com/llm-d/llm-d-async/pull/609">SQL lifecycle</a> · <a href="https://github.com/llm-d/llm-d/pull/3300">llm-d dashboard aggregation</a><br>
+<strong>Open PRs</strong> · <a href="https://github.com/llm-d/llm-d/pull/3324">GCP monitoring alignment</a> · <a href="https://github.com/llm-d/llm-d/pull/3325">Dashboard release scoping</a></td>
 </tr>
 <tr>
 <td><strong>Runtime resilience</strong></td>
