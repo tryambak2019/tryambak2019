@@ -2,6 +2,14 @@
 
 Building and testing model-serving systems for scale and failure recovery.
 
+**Upstream work** ·
+[Agent Substrate](https://github.com/agent-substrate/substrate/pull/3493) ·
+[Dynamo](https://github.com/ai-dynamo/snapshot/pull/518) ·
+[llm-d](https://github.com/llm-d/llm-d/pull/3300) ·
+[Semantic Router](https://github.com/vllm-project/semantic-router/pull/8943) ·
+[SGLang (in review)](https://github.com/sgl-project/sglang/pull/42780) ·
+[vLLM](https://github.com/vllm-project/vllm/pull/75899)
+
 ## Ongoing work
 
 <table>
