@@ -1,0 +1,32 @@
+name: Refresh upstream activity
+
+on:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: upstream-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Generate charts from public PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/update-activity.mjs
+      - name: Publish activity changes
+        run: |
+          git add README.md activity/monthly.svg activity/repositories.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: refresh upstream activity charts'
+          git push

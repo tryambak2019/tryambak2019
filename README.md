@@ -62,3 +62,15 @@ Added <strong>Agent Substrate</strong> policy checks to reject unsupported upgra
 </td>
 </tr>
 </table>
+
+## Upstream activity
+
+<!-- upstream-activity:start -->
+**20 merged PRs** across **10 upstream repositories** · 2026-01-01 to 2026-12-26 (UTC) · [Source PRs](https://github.com/search?type=pullrequests&q=author%3Atryambak2019%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3Atryambak2019%20merged%3A2026-01-01..2026-12-26)
+
+<img src="activity/monthly.svg" width="540" alt="Line chart of public upstream PRs merged by month.">
+
+<img src="activity/repositories.svg" width="540" alt="Donut chart of public upstream PRs merged by repository.">
+
+<sub>Last updated 2026-12-26 (UTC). Counts public PRs authored by @tryambak2019 and merged into repositories outside the personal account.</sub>
+<!-- upstream-activity:end -->
