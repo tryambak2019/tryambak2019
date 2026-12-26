@@ -49,7 +49,7 @@ Added <strong>Agent Substrate</strong> policy checks to reject unsupported upgra
 </tr>
 <tr>
 <td><strong>Agentic serving</strong></td>
-<td>Enabled ReMoM to stream its final response directly to clients while preserving its multi-round reasoning workflow.<br>
+<td>Enabled live streaming of ReMoM’s final answers, with cancellation on disconnect.<br>
 <strong>Merged</strong> · <a href="https://github.com/vllm-project/semantic-router/pull/8943">ReMoM native streaming</a><br>
 <strong>Open PR</strong> · <a href="https://github.com/vllm-project/semantic-router/pull/9756">Semantic Router response consistency</a></td>
 </tr>
