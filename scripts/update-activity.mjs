@@ -1,6 +1,16 @@
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 
+const readme = readFileSync('README.md', 'utf8');
+const markers = /<!-- upstream-activity:start -->[\s\S]*?<!-- upstream-activity:end -->/;
+const current = readme.match(markers)?.[0];
+if (!current) throw new Error('Missing README activity markers');
+// Remove the hidden marker to resume publishing the section.
+if (current.includes('<!-- upstream-activity:hidden -->')) {
+  console.log('Upstream activity is hidden. Skipping refresh.');
+  process.exit(0);
+}
+
 const account = 'tryambak2019';
 const now = new Date();
 const months = Array.from({ length: 12 }, (_, i) =>
@@ -117,13 +127,8 @@ const assets = {
   'activity/monthly.svg': trendChart(),
   'activity/repositories.svg': repositoryChart(),
 };
-const readme = readFileSync('README.md', 'utf8');
-const markers = /<!-- upstream-activity:start -->[\s\S]*?<!-- upstream-activity:end -->/;
-if (!markers.test(readme)) throw new Error('Missing README activity markers');
-
 const plural = (count, singular, form = singular + 's') => count === 1 ? singular : form;
 const totals = `**${total} merged ${plural(total, 'PR')}** across **${repositories.size} upstream ${plural(repositories.size, 'repository', 'repositories')}**`;
-const current = readme.match(markers)[0];
 const ownRepoCounts = pages[0].total_count !== total;
 if (ownRepoCounts) throw new Error('The upstream search returned a repository owned by the profile');
 const unchanged = current.includes(totals) && current.includes(start) &&
@@ -135,6 +140,8 @@ if (unchanged) {
 } else {
   const search = 'https://github.com/search?type=pullrequests&q=' + encodeURIComponent(query);
   const section = `<!-- upstream-activity:start -->
+## Upstream activity
+
 ${totals} · ${start} to ${today} (UTC) · [Source PRs](${search})
 
 <img src="activity/monthly.svg" width="540" alt="Line chart of public upstream PRs merged by month.">
